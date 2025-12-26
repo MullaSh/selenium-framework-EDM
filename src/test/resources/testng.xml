@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="EDMTestSuite" parallel="false">
+
+    <test name="LoginOnceAndRunAllTests">
+        <classes>
+            <!-- Login cuma sekali di AddMapTest -->
+            <class name="base.BaseTest"/>
+            <class name="tests.nwsmapping.AddMapTest"/>
+            <class name="tests.nwsmapping.ViewMapTest"/>
+            <class name="tests.nwsmapping.EditMapTest"/>
+            <class name="tests.nwsmapping.DeleteMapTest"/>
+        </classes>
+    </test>
+
+</suite>

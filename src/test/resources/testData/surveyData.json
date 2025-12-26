@@ -1,0 +1,17 @@
+{
+  "survey": {
+    "name": "test selenium",
+    "code": "SLN001",
+    "subject": "Pelanggan yang terhormat - ",
+    "attachmentPath": "C:\\Users\\mshadra\\Desktop\\Insertion\\Soulmate-CombinedCredit.jpg"
+  },
+  "mapping": {
+    "mapCode": "selenium",
+    "mapName": "selenium",
+    "description": "selenium desc"
+  },
+  "group": {
+    "groupName": "test group",
+    "description": "desc group"
+  }
+}
