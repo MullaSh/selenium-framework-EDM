@@ -17,41 +17,6 @@ The framework is designed with **Page Object Model (POM)** principles to ensure 
 
 ---
 
-## 📂 Project Structure
-selenium-demo
-├── pom.xml
-├── src
-│ ├── test
-│ │ ├── java
-│ │ │ ├── base
-│ │ │ │ └── BaseTest.java
-│ │ │ ├── pages
-│ │ │ │ ├── BasePage.java
-│ │ │ │ ├── LoginPage.java
-│ │ │ │ ├── NGroupPage.java
-│ │ │ │ ├── NMappingPage.java
-│ │ │ │ ├── NSurveyPage.java
-│ │ │ │ └── RptTabulationPage.java
-│ │ │ ├── tests
-│ │ │ │ ├── loginedm
-│ │ │ │ ├── nwsgroup
-│ │ │ │ ├── nwsmapping
-│ │ │ │ ├── nwssurvey
-│ │ │ │ └── reporttabulation
-│ │ │ └── utils
-│ │ │ └── JsonDataReader.java
-│ │ └── resources
-│ │ ├── log4j2.xml
-│ │ ├── testng.xml
-│ │ └── testData
-│ │ ├── loginData.json
-│ │ ├── groupData.json
-│ │ ├── mappingData.json
-│ │ └── surveyData.json
-
-
----
-
 ## 🧠 Framework Design
 
 ### ✔ Page Object Model (POM)
